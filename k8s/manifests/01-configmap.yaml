@@ -1,0 +1,19 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: exam-web-config
+  namespace: exam-k8s
+data:
+  index.html: |
+    <!DOCTYPE html>
+    <html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <title>Exam Web</title>
+    </head>
+    <body>
+        <h1>Имя: Зеленин Иван Сергеевич</h1>
+        <p>Группа: М4105 </p>
+        <p>Версия: v1</p>
+    </body>
+    </html>
